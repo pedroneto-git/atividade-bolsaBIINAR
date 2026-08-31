@@ -102,6 +102,8 @@ print(planilhactremec)
 3    NaN  
 4    NaN  
 ..   ...  
+
+erro 404
 212  NaN  
 213  NaN  
 214  NaN  
