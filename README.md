@@ -96,6 +96,8 @@ print(planilhactremec)
 216             NaN                  NaN       NaN         NaN  Concluinte   
 
      CPF  
+
+     erro 404
 0    NaN  
 1    NaN  
 2    NaN  
